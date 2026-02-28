@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logistics Company Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="font-sans antialiased text-gray-900 bg-white">
+    
+    <!-- Navigation Bar -->
+    <header class="bg-white shadow-md py-4">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <a href="#" class="text-2xl font-bold text-blue-600">LogiSwift</a>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#home" class="text-gray-700 hover:text-blue-600">Home</a></li>
+                    <li><a href="#services" class="text-gray-700 hover:text-blue-600">Services</a></li>
+                    <li><a href="#about" class="text-gray-700 hover:text-blue-600">About Us</a></li>
+                    <li><a href="#contact" class="text-gray-700 hover:text-blue-600">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-blue-700 text-white py-20">
+        <div class="container mx-auto text-center px-4">
+            <h1 class="text-5xl font-extrabold leading-tight mb-6">Your Trusted Partner in Global Logistics</h1>
+            <p class="text-xl mb-8">Efficient, Reliable, and Secure Shipping Solutions Worldwide.</p>
+            <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full text-lg transition duration-300">Get a Quote</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Our Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div class="text-blue-600 text-5xl mb-4">🚚</div>
+                    <h3 class="text-2xl font-semibold mb-4">Freight Shipping</h3>
+                    <p class="text-gray-600">Reliable and cost-effective freight solutions for all your cargo needs, by land, sea, or air.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div class="text-blue-600 text-5xl mb-4">📦</div>
+                    <h3 class="text-2xl font-semibold mb-4">Warehousing & Distribution</h3>
+                    <p class="text-gray-600">Secure storage and efficient distribution services to optimize your supply chain.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div class="text-blue-600 text-5xl mb-4">✈️</div>
+                    <h3 class="text-2xl font-semibold mb-4">Customs Clearance</h3>
+                    <p class="text-gray-600">Hassle-free customs brokerage to ensure smooth international shipments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us / Why Choose Us Section -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">Why Choose LogiSwift?</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-lg text-gray-700">
+                    <p class="mb-6">At LogiSwift, we are dedicated to providing unparalleled logistics services tailored to your unique business requirements. With years of experience and a global network, we ensure your goods reach their destination safely and on time.</p>
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Global Reach & Local Expertise</li>
+                        <li>Advanced Tracking & Transparency</li>
+                        <li>Dedicated Customer Support</li>
+                        <li>Cost-Effective & Flexible Solutions</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://via.placeholder.com/600x400" alt="Logistics warehouse" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials/Clients Section -->
+    <section class="bg-blue-800 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12">What Our Clients Say</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-blue-700 p-8 rounded-lg shadow-lg">
+                    <p class="italic text-lg mb-4">"LogiSwift has transformed our supply chain. Their efficiency and reliability are unmatched. Highly recommended!"</p>
+                    <p class="font-semibold">- Jane Doe, CEO of Global Imports</p>
+                </div>
+                <div class="bg-blue-700 p-8 rounded-lg shadow-lg">
+                    <p class="italic text-lg mb-4">"Excellent service from start to finish. Our shipments are always on time and handled with care."</p>
+                    <p class="font-semibold">- John Smith, Operations Manager at Tech Solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-12">Get in Touch</h2>
+            <p class="text-xl mb-8">Have questions or need a custom quote? Contact us today!</p>
+            <div class="max-w-xl mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <form class="space-y-6">
+                    <div>
+                        <label for="name" class="sr-only">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label for="email" class="sr-only">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label for="message" class="sr-only">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-md transition duration-300">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto text-center px-4">
+            <p>&copy; 2023 LogiSwift. All rights reserved.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="text-gray-400 hover:text-white">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-white">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
